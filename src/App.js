@@ -4,7 +4,7 @@ import 'react-toastify/dist/ReactToastify.css';
 import './style.css';
 
 
-const accounts = ['amex', 'revolut', 'ca1', 'treat fund'];
+const accounts = ['amex', 'revolut', 'ca1', 'treat fund', 'ja'];
 
 export default class App extends React.Component {
   constructor(props) {
@@ -61,7 +61,8 @@ export default class App extends React.Component {
   getAccount(line) {
     let account = null;
     accounts.forEach(acc => {
-      if (line.toLowerCase().includes(acc)) {
+      // Match whole words only so short names like "ja" don't match "jam"
+      if (new RegExp(`\\b${acc}\\b`, 'i').test(line)) {
         account = acc;
       }
     });
