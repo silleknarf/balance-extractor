@@ -5,7 +5,7 @@ h1, p {
 
 textarea {
   width: 100%;
-  min-height: 50vh;
+  min-height: 30vh;
   margin: 10px;
   font-size: 20px;
 }
