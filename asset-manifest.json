@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/balance-extractor/static/css/main.52181045.css",
-    "main.js": "/balance-extractor/static/js/main.e466fb4e.js",
+    "main.css": "/balance-extractor/static/css/main.b7e6cab7.css",
+    "main.js": "/balance-extractor/static/js/main.afd7ecd3.js",
     "index.html": "/balance-extractor/index.html",
-    "main.52181045.css.map": "/balance-extractor/static/css/main.52181045.css.map",
-    "main.e466fb4e.js.map": "/balance-extractor/static/js/main.e466fb4e.js.map"
+    "main.b7e6cab7.css.map": "/balance-extractor/static/css/main.b7e6cab7.css.map",
+    "main.afd7ecd3.js.map": "/balance-extractor/static/js/main.afd7ecd3.js.map"
   },
   "entrypoints": [
-    "static/css/main.52181045.css",
-    "static/js/main.e466fb4e.js"
+    "static/css/main.b7e6cab7.css",
+    "static/js/main.afd7ecd3.js"
   ]
 }
