@@ -154,7 +154,6 @@ export default class App extends React.Component {
         </div>
         <textarea
           type="text"
-          rows={30}
           value={this.state.value}
           onChange={this.handleChange}
         />
